@@ -1,0 +1,196 @@
+/* Pure page background aur centering */
+.page {
+  min-height: 100vh;
+  background: #8c9db6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* Container */
+.requests-container {
+  width: 100%;
+  max-width: 1100px; /* Increased width */
+  font-family: "Poppins", sans-serif;
+  padding: 30px; /* Increased padding */
+  color: #333;
+  background: #fefefe;
+  border-radius: 16px; /* Slightly larger border-radius */
+  height: auto; /* Changed height to auto for flexibility */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Stronger shadow */
+}
+
+h2 {
+  font-size: 28px; /* Increased font size */
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 18px; /* Increased font size */
+  color: #666;
+  margin-bottom: 25px; /* Increased margin */
+}
+
+/* Card styling */
+.request-card {
+  background: #fff;
+  border-radius: 16px; /* Slightly larger border-radius */
+  padding: 22px; /* Increased padding */
+  margin-bottom: 20px; /* Increased margin */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.request-card:hover {
+  transform: translateY(-4px); /* Slightly more lift on hover */
+}
+
+/* Header */
+.request-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.request-header h3 {
+  font-size: 22px; /* Increased font size */
+  font-weight: 600;
+  margin-left: 10px; /* Increased margin */
+  flex-grow: 1;
+}
+
+/* Icons */
+.icon {
+  margin-right: 8px; /* Increased margin */
+  color: #666;
+}
+
+.location {
+  color: #007bff;
+  font-size: 24px; /* Increased font size */
+}
+
+/* ===== Status Badges with Icons ===== */
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Increased gap */
+  padding: 8px 16px; /* Increased padding */
+  border-radius: 24px; /* Larger border-radius */
+  font-size: 18px; /* Increased font size */
+  font-weight: 600;
+}
+
+.status svg {
+  font-size: 18px; /* Increased font size */
+}
+
+/* Pending */
+.status-pending {
+  background: #fff8d6;
+  color: #b38f00;
+}
+.status-pending svg {
+  color: #b38f00;
+}
+.status-pending::before {
+  font-family: "Font Awesome 5 Free";
+  content: "\f251"; /* fa-hourglass-half */
+  font-weight: 900;
+}
+
+/* Approved */
+.status-approved {
+  background: #d4f8d4;
+  color: #2b8a3e;
+}
+.status-approved svg {
+  color: #2b8a3e;
+}
+.status-approved::before {
+  font-family: "Font Awesome 5 Free";
+  content: "\f058"; /* fa-check-circle */
+  font-weight: 900;
+}
+
+/* Rejected */
+.status-rejected {
+  background: #fcd6d6;
+  color: #c92a2a;
+}
+.status-rejected svg {
+  color: #c92a2a;
+}
+.status-rejected::before {
+  font-family: "Font Awesome 5 Free";
+  content: "\f057"; /* fa-times-circle */
+  font-weight: 900;
+}
+
+/* Request details */
+.request-details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px; /* Increased margin */
+  flex-wrap: wrap;
+}
+
+.request-details div {
+  display: flex;
+  align-items: center;
+  font-size: 16px; /* Increased font size */
+  margin: 6px 0; /* Increased margin */
+}
+
+/* Summary Section */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px; /* Increased margin */
+}
+
+.box {
+  flex: 1;
+  margin: 0 8px; /* Increased margin */
+  padding: 16px; /* Increased padding */
+  border-radius: 10px; /* Slightly larger border-radius */
+  text-align: center;
+  font-size: 16px; /* Increased font size */
+  font-weight: 600;
+}
+
+.total {
+  background: #f3e2e2;
+}
+
+.pending {
+  background: #f3df7d;
+  color: #413509;
+}
+
+.approved {
+  background: #479c47;
+  color: #021f08;
+}
+
+.rejected {
+  background: #d88585;
+  color: #960606;
+  
+}
+.back-btn {
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #357abd;
+}

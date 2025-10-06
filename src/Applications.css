@@ -1,0 +1,106 @@
+/* Container */
+.table-container {
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+/* Table */
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.requests-table th,
+.requests-table td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.requests-table thead {
+  background: #004080;
+  color: white;
+}
+
+.requests-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.requests-table tbody tr:hover {
+  background-color: #f1f7ff;
+}
+
+/* Status */
+.status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.status.pending {
+  background-color: #ffeb99;
+  color: #856404;
+}
+
+.status.approved {
+  background-color: #c6f6d5;
+  color: #2f855a;
+}
+
+.status.rejected {
+  background-color: #fed7d7;
+  color: #c53030;
+}
+
+/* Action buttons wrapper */
+.action-buttons {
+  display: flex;
+  gap: 10px; /* dono buttons ke darmiyan space */
+  justify-content: center;
+}
+
+/* Approve button */
+.btn-approve {
+  background: linear-gradient(135deg, #4caf50, #2e7d32) !important;
+  color: #fff !important;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-approve:hover:not(:disabled) {
+  background: linear-gradient(135deg, #66bb6a, #388e3c) !important;
+  transform: translateY(-2px);
+}
+
+/* Reject button */
+.btn-reject {
+  background: linear-gradient(135deg, #f44336, #c62828) !important;
+  color: #fff !important;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-reject:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ef5350, #d32f2f) !important;
+  transform: translateY(-2px);
+}
+
+/* Disabled state */
+.btn-approve:disabled,
+.btn-reject:disabled {
+  background: #bdbdbd !important;
+  cursor: not-allowed;
+  transform: none;
+  opacity: 0.7;
+}
